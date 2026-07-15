@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'dashboard', middleware: 'admin' })
-useSeoMeta({ title: 'Agence — Front SEO' })
+useSeoMeta({ title: 'Agence — ContentPilot' })
 
 const { agency, fetchMe } = useAuth()
 const agencyApi = useAgency()

@@ -3,7 +3,7 @@ import type { FormSubmitEvent } from '@nuxt/ui'
 import type { LoginPayload } from '~/types/auth'
 
 definePageMeta({ layout: 'auth' })
-useSeoMeta({ title: 'Connexion — Front SEO' })
+useSeoMeta({ title: 'Connexion — ContentPilot' })
 
 const { login } = useAuth()
 const toast = useToast()

@@ -2,7 +2,7 @@
 import type { FormSubmitEvent } from '@nuxt/ui'
 
 definePageMeta({ layout: 'auth' })
-useSeoMeta({ title: 'Mot de passe oublié — Front SEO' })
+useSeoMeta({ title: 'Mot de passe oublié — ContentPilot' })
 
 const api = useApi()
 const toast = useToast()

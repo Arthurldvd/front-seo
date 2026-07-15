@@ -16,7 +16,7 @@ if (!article.value) {
   throw createError({ statusCode: 404, statusMessage: 'Contenu introuvable', fatal: true })
 }
 
-useSeoMeta({ title: () => `${article.value?.title ?? 'Contenu'} — Front SEO` })
+useSeoMeta({ title: () => `${article.value?.title ?? 'Contenu'} — ContentPilot` })
 
 const form = reactive({
   title: article.value.title,

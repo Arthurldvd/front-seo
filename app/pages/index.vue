@@ -2,10 +2,10 @@
 const { isAuthenticated } = useAuth()
 
 useSeoMeta({
-  title: 'Front SEO — Génération de contenu SEO par IA',
+  title: 'ContentPilot — Génération de contenu SEO par IA',
   description:
     "Idées de sujets, rédaction d'articles et de posts, curation RSS et export Notion pour votre stratégie de content marketing.",
-  ogTitle: 'Front SEO — Génération de contenu SEO par IA',
+  ogTitle: 'ContentPilot — Génération de contenu SEO par IA',
   ogDescription: 'Créez du contenu SEO de qualité, sans la page blanche.',
   ogType: 'website',
 })
@@ -39,7 +39,7 @@ const features = [
     <header class="mx-auto flex max-w-6xl items-center justify-between px-4 py-6">
       <div class="flex items-center gap-2">
         <UIcon name="i-lucide-sparkles" class="size-6 text-primary" />
-        <span class="text-lg font-bold">Front SEO</span>
+        <span class="text-lg font-bold">ContentPilot</span>
       </div>
       <div class="flex items-center gap-2">
         <UButton :to="isAuthenticated ? '/app' : '/login'" variant="ghost" color="neutral">

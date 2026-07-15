@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'dashboard' })
-useSeoMeta({ title: 'Tableau de bord — Front SEO' })
+useSeoMeta({ title: 'Tableau de bord — ContentPilot' })
 
 const { user, agency, isAdmin } = useAuth()
 const articles = useArticles()

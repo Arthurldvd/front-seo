@@ -2,7 +2,7 @@
 import type { FormSubmitEvent } from '@nuxt/ui'
 
 definePageMeta({ layout: 'auth' })
-useSeoMeta({ title: 'Rejoindre votre agence — Front SEO' })
+useSeoMeta({ title: 'Rejoindre votre agence — ContentPilot' })
 
 const api = useApi()
 const route = useRoute()

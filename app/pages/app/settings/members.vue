@@ -2,7 +2,7 @@
 import type { Role, User } from '~/types/auth'
 
 definePageMeta({ layout: 'dashboard', middleware: 'admin' })
-useSeoMeta({ title: 'Membres — Front SEO' })
+useSeoMeta({ title: 'Membres — ContentPilot' })
 
 const { user } = useAuth()
 const members = useMembers()

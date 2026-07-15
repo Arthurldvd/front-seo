@@ -2,7 +2,7 @@
 import type { FormSubmitEvent } from '@nuxt/ui'
 
 definePageMeta({ layout: 'auth' })
-useSeoMeta({ title: 'Réinitialiser le mot de passe — Front SEO' })
+useSeoMeta({ title: 'Réinitialiser le mot de passe — ContentPilot' })
 
 const api = useApi()
 const route = useRoute()

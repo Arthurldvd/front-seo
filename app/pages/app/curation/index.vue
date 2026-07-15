@@ -3,7 +3,7 @@ import type { TabsItem } from '@nuxt/ui'
 import type { CurationItem, CurationItemStatus, Source } from '~/types/curation'
 
 definePageMeta({ layout: 'dashboard' })
-useSeoMeta({ title: 'Curation — Front SEO' })
+useSeoMeta({ title: 'Curation — ContentPilot' })
 
 const { isAdmin } = useAuth()
 const curation = useCuration()

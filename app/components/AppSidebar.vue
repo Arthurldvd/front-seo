@@ -10,7 +10,7 @@ defineEmits<{ navigate: [] }>()
     <div class="flex items-center gap-2 px-2">
       <UIcon name="i-lucide-sparkles" class="size-6 text-primary" />
       <div class="min-w-0">
-        <p class="truncate text-sm font-semibold">{{ agency?.name ?? 'Front SEO' }}</p>
+        <p class="truncate text-sm font-semibold">{{ agency?.name ?? 'ContentPilot' }}</p>
         <p class="text-xs text-muted">Content marketing</p>
       </div>
     </div>

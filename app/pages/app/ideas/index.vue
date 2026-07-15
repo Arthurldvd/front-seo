@@ -2,7 +2,7 @@
 import type { Article, Idea, IdeaStatus } from '~/types/content'
 
 definePageMeta({ layout: 'dashboard' })
-useSeoMeta({ title: 'Idées — Front SEO' })
+useSeoMeta({ title: 'Idées — ContentPilot' })
 
 const ideas = useIdeas()
 const toast = useToast()
@@ -12,6 +12,19 @@ const { data, refresh } = await useAsyncData('ideas', () => ideas.list())
 const generateOpen = ref(false)
 const writeOpen = ref(false)
 const writeIdea = ref<Idea | null>(null)
+const statusFilter = ref<IdeaStatus | 'ALL'>('ALL')
+
+const statusItems = [
+  { label: 'Toutes', value: 'ALL' },
+  ...(Object.keys(ideaStatusLabel) as IdeaStatus[]).map((value) => ({
+    label: ideaStatusLabel[value],
+    value,
+  })),
+]
+
+const filtered = computed(() =>
+  (data.value ?? []).filter((idea) => statusFilter.value === 'ALL' || idea.status === statusFilter.value),
+)
 
 const onGenerated = async () => {
   await refresh()
@@ -57,6 +70,10 @@ const onArticleGenerated = async (article: Article) => {
       </template>
     </PageHeader>
 
+    <div v-if="data?.length" class="mb-4 flex justify-end">
+      <USelect v-model="statusFilter" :items="statusItems" class="w-48" />
+    </div>
+
     <EmptyState
       v-if="!data?.length"
       icon="i-lucide-lightbulb"
@@ -68,9 +85,16 @@ const onArticleGenerated = async (article: Article) => {
       </UButton>
     </EmptyState>
 
+    <EmptyState
+      v-else-if="!filtered.length"
+      icon="i-lucide-lightbulb"
+      title="Aucune idée"
+      description="Aucune idée ne correspond à ce statut."
+    />
+
     <div v-else class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       <IdeaCard
-        v-for="idea in data"
+        v-for="idea in filtered"
         :key="idea.id"
         :idea="idea"
         @status="(status: IdeaStatus) => onStatus(idea, status)"

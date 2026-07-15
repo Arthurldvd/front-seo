@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'dashboard' })
-useSeoMeta({ title: 'Profil — Front SEO' })
+useSeoMeta({ title: 'Profil — ContentPilot' })
 
 const { user, fetchMe } = useAuth()
 const profile = useProfile()

@@ -2,7 +2,7 @@
 import type { Article, ArticleStatus } from '~/types/content'
 
 definePageMeta({ layout: 'dashboard' })
-useSeoMeta({ title: 'Contenus — Front SEO' })
+useSeoMeta({ title: 'Contenus — ContentPilot' })
 
 const articles = useArticles()
 

@@ -3,7 +3,7 @@ import type { FormSubmitEvent } from '@nuxt/ui'
 import type { RegisterPayload } from '~/types/auth'
 
 definePageMeta({ layout: 'auth' })
-useSeoMeta({ title: 'Créer une agence — Front SEO' })
+useSeoMeta({ title: 'Créer une agence — ContentPilot' })
 
 const { register } = useAuth()
 const toast = useToast()

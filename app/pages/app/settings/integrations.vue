@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'dashboard', middleware: 'admin' })
-useSeoMeta({ title: 'Intégrations — Front SEO' })
+useSeoMeta({ title: 'Intégrations — ContentPilot' })
 
 const notion = useNotion()
 const toast = useToast()
